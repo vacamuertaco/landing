@@ -63,7 +63,7 @@ export const COPY: Record<Lang, Copy> = {
     // Textos de error: NO están en el diseño, son propuestos. Revisar.
     errorInvalid: "Ingresá un email válido.",
     errorServer: "No pudimos guardar tu email. Probá de nuevo en un momento.",
-    homeLabel: "vacamuerta.co, inicio",
+    homeLabel: "vacamuerta.co, ir al inicio",
     mapAlt:
       "Mapa de Argentina con la formación Vaca Muerta resaltada en amarillo, en Neuquén, y su detalle ampliado sobre el Atlántico.",
     legalBefore: "© 2026 ",
@@ -95,7 +95,7 @@ export const COPY: Record<Lang, Copy> = {
     // Error texts are NOT in the design, they are proposed. Review.
     errorInvalid: "Enter a valid email address.",
     errorServer: "We couldn't save your email. Please try again in a moment.",
-    homeLabel: "vacamuerta.co, home",
+    homeLabel: "vacamuerta.co, go to home page",
     mapAlt:
       "Map of Argentina with the Vaca Muerta formation highlighted in yellow, in Neuquén, and its enlarged detail over the Atlantic.",
     legalBefore: "© 2026 ",

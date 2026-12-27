@@ -48,8 +48,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 
 /* Wordmark */
-.vm-wordmark { font-family: var(--font-display); font-weight: 700; font-size: 28px; line-height: 1; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
-.vm-wordmark b { font-weight: 700; color: var(--link); }
 
 /* Button */
 .vm-btn {
@@ -81,6 +79,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   background: var(--header-bg); color: var(--header-ink);
 }
 .vm-header-brand, .vm-header-brand:visited { text-decoration: none; }
+/* Marca Línea E (manual del 26/12/2026): 36 px de alto en escritorio y 28 px en celular, mínimo 120 px de ancho. */
+.vm-header-brand { display: inline-flex; flex: 0 0 auto; line-height: 0; }
+.vm-brand-logo { display: block; height: 36px; width: auto; min-width: 120px; }
 
 /* SiteHeader, light tone (landing de lanzamiento) */
 .vm-header-light {
@@ -169,6 +170,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .vm-legal p { font-size: 11px; }
 }
 @media (max-width: 560px) {
+  .vm-brand-logo { height: 28px; }
   .vm-topics { grid-template-columns: 1fr 1fr; gap: var(--space-2); }
   .vm-topic { min-height: 44px; padding: 6px 10px; }
   .vm-subscribe-bar { flex-wrap: wrap; padding: var(--space-2); }

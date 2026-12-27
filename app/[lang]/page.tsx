@@ -25,9 +25,15 @@ export default async function LaunchPage({
           className="vm-header-brand"
           aria-label={t.homeLabel}
         >
-          <span className="vm-wordmark">
-            vacamuerta<b>.co</b>
-          </span>
+          {/* Marca Línea E: siempre el SVG oficial (versión color, fondo claro). */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- SVG estático de la marca. */}
+          <img
+            className="vm-brand-logo"
+            src="/marca/vacamuerta-E_horizontal_color.svg"
+            alt=""
+            width={240}
+            height={36}
+          />
         </a>
         <a
           className="vm-lang"
